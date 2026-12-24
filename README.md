@@ -1,6 +1,8 @@
 ## Hi there 👋
 
-I am **MohammadParsa Dini**, currently in my first year of  PhD at HKUST and ECE department. I am an AI enthusiast with interests in:
+I am **MohammadParsa Dini**, currently in my first year of  PhD at HKUST and ECE department.
+
+<!--I am an AI enthusiast with interests in:
 
 
 
@@ -18,6 +20,9 @@ I am **MohammadParsa Dini**, currently in my first year of  PhD at HKUST and ECE
 My ongoing projects are:
 - [Machine Unlearning in Generative Models](https://github.com/MohammadParsaTheFirst/unlearning_task)
 - Source localization
+-->
+
+
 
 Feel free to reach out to me at:
 - 📫 `m.parsa.dini@gmail.com` or `mdini@connect.ust.hk`
